@@ -47,3 +47,5 @@ Datorns automatiska synkronisering jämför båda mapparna och skickar kodändri
 Den hämtar också nya kodändringar från GitHub. Detta är inte en publicering av webbplatsen.
 Om samma fil ändras på två håll samtidigt sparas båda versionerna för manuell kontroll.
 
+
+När datorn är avstängd synkroniseras inget. Ändringar hämtas automatiskt nästa gång datorn är igång och du är inloggad.

@@ -49,3 +49,5 @@ Om samma fil ändras på två håll samtidigt sparas båda versionerna för manu
 
 
 När datorn är avstängd synkroniseras inget. Ändringar hämtas automatiskt nästa gång datorn är igång och du är inloggad.
+
+Synkroniseringen kontrollerar koden ungefär varannan minut. OneDrive används för skolans molnlagring, men själva PHP-webbplatsen körs bara lokalt i Herd.

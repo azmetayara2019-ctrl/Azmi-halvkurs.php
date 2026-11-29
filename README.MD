@@ -1,1 +1,38 @@
-# HALVKURSPROJEKT
+# Halvkursprojekt – webbserverprogrammering (E)
+
+En enkel Pinterest-inspirerad CRD-webbplats byggd med PHP, lärarens `router.php` och JSON-filer.
+Projektet är inte kopplat till Edubytes.
+
+## Funktioner
+
+- Registrera dig med e-post och lösenord, logga in och logga ut.
+- Se alla inlägg utan att logga in.
+- Skapa inlägg med titel, text och valfri bild från datorn (JPG, PNG eller WebP, högst 2 MB).
+- Ta bort dina egna inlägg när du är inloggad.
+- Inläggen sparas i `posts.json`. Bilderna sparas i `uploads/`.
+
+## Starta lokalt
+
+Öppna terminalen i projektmappen och kör:
+
+```bash
+php -S localhost:8000 index.php
+```
+
+Öppna sedan `http://localhost:8000/register` och skapa ditt konto.
+
+## Användare och GitHub
+
+Filen `users.json` skapas automatiskt med en tom lista (`[]`) vid första starten. Den ignoreras av Git för att e-postadresser och lösenordshashar inte ska laddas upp till det offentliga repositoryt. Det finns därför inga förregistrerade användare i den nya GitHub-versionen.
+
+GitHub kör inte PHP-koden. Om samma projekt tidigare kördes på en annan server med en egen `users.json` påverkas inte de kontona av en GitHub-uppdatering.
+
+## Kod
+
+- `index.php` – routes, sessions, registrering, inloggning och uppladdning.
+- `router.php` och `response.php` – lärarens hjälpfiler.
+- `postsModel.php` – läser och sparar inlägg i JSON.
+- `views/` – enkla PHP-sidor med formulär och visning.
+- `style.css` – sidans grundläggande utseende.
+
+Koden innehåller korta svenska kommentarer som förklarar vad, varför och hur.

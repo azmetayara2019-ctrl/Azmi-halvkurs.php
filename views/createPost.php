@@ -18,7 +18,7 @@
     <!-- HUR: type="file" skickar en bild som PHP hittar i $_FILES. -->
     <label for="image">Välj bild (frivilligt)</label>
     <input id="image" type="file" name="image" accept="image/jpeg,image/png,image/webp">
-    <p class="hint">JPG, PNG eller WebP. Högst 2 MB.</p>
+    <p class="hint">JPG, PNG eller WebP. Högst 10 MB. Om bilden inte fungerar, prova ett inlägg utan bild.</p>
 
     <button type="submit">Spara inlägg</button>
 

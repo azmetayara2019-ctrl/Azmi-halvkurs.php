@@ -228,15 +228,15 @@ App::post('/posts', function () {
         // VARFÖR: Felaktiga uppladdningar får inte sparas.
         // HUR: UPLOAD_ERR_OK betyder att PHP tog emot filen.
         if ($_FILES['image']['error'] !== UPLOAD_ERR_OK) {
-            Res::redirect_error('/posts/create', 'Det gick inte att ladda upp bilden');
+            Res::redirect_error('/posts/create', 'Uppladdningen misslyckades. Prova JPG PNG eller WebP under 10 MB');
             return;
         }
 
-        // VAD: Tillåt bara filer på högst 2 MB.
-        // VARFÖR: Vi vill inte spara onödigt stora filer.
+        // VAD: Tillåt bilder på högst 10 MB.
+        // VARFÖR: Vanliga mobilbilder kan vara större än 2 MB.
         // HUR: size är filstorleken i byte.
-        if ($_FILES['image']['size'] > 2 * 1024 * 1024) {
-            Res::redirect_error('/posts/create', 'Bilden far vara hogst 2 MB');
+        if ($_FILES['image']['size'] > 10 * 1024 * 1024) {
+            Res::redirect_error('/posts/create', 'Bilden ar for stor. Valj en bild pa hogst 10 MB');
             return;
         }
 

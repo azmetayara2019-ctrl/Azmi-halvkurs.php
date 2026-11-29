@@ -16,6 +16,13 @@ if (!file_exists(__DIR__ . '/users.json')) {
     file_put_contents(__DIR__ . '/users.json', '[]');
 }
 
+// VAD: Skapa en tom inläggslista om den saknas.
+// VARFÖR: Bilder och inlägg är lokalt innehåll, inte offentlig GitHub-kod.
+// HUR: Samma file_exists och file_put_contents som för användarlistan.
+if (!file_exists(__DIR__ . '/posts.json')) {
+    file_put_contents(__DIR__ . '/posts.json', '[]');
+}
+
 
 // VAD: En session gör att PHP kan komma ihåg användaren.
 // VARFÖR: Man måste vara inloggad för att skapa och ta bort inlägg.

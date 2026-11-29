@@ -25,6 +25,8 @@ php -S localhost:8000 index.php
 
 Filen `users.json` skapas automatiskt med en tom lista (`[]`) vid första starten. Den ignoreras av Git för att e-postadresser och lösenordshashar inte ska laddas upp till det offentliga repositoryt. Det finns därför inga förregistrerade användare i den nya GitHub-versionen.
 
+`posts.json` och bilderna i `uploads/` hålls också utanför GitHub. Båda JSON-filerna skapas automatiskt om de saknas. Därför synkroniseras **källkoden** med GitHub, medan registreringar, inlägg och bilder lagras lokalt i OneDrive-kopian och visas via Herd.
+
 GitHub kör inte PHP-koden. Om samma projekt tidigare kördes på en annan server med en egen `users.json` påverkas inte de kontona av en GitHub-uppdatering.
 
 ## Kod

@@ -38,3 +38,12 @@ GitHub kör inte PHP-koden. Om samma projekt tidigare kördes på en annan serve
 - `style.css` – sidans grundläggande utseende.
 
 Koden innehåller korta svenska kommentarer som förklarar vad, varför och hur.
+
+## Arbeta med projektet
+
+Webbplatsen öppnas lokalt genom Herd på `http://halvkurs.test`.
+Du kan redigera PHP-koden i antingen Herd-mappen eller skolans OneDrive-mapp.
+Datorns automatiska synkronisering jämför båda mapparna och skickar kodändringar till GitHub.
+Den hämtar också nya kodändringar från GitHub. Detta är inte en publicering av webbplatsen.
+Om samma fil ändras på två håll samtidigt sparas båda versionerna för manuell kontroll.
+

@@ -26,7 +26,10 @@ class Posts
     // HUR: json_encode gör om PHP-arrayen till JSON-text.
     private static function saveAll($posts)
     {
-        file_put_contents('posts.json', json_encode($posts, JSON_PRETTY_PRINT));
+        file_put_contents(
+            'posts.json',
+            json_encode($posts, JSON_PRETTY_PRINT)
+        );
     }
 
 

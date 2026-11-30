@@ -6,7 +6,7 @@ include('start.php');
 ?>
 
 <h2>Alla inlägg</h2>
-<p>En enkel anslagstavla inspirerad av Pinterest.</p>
+<p>Inspirerad av Pinterest</p>
 
 <div class="posts">
 
@@ -45,7 +45,10 @@ include('start.php');
             // VAD: Visa knappen bara för den som skapade inlägget.
             // VARFÖR: Andra användare ska inte kunna ta bort det.
             // HUR: Jämför inläggets uid med den inloggade användarens id.
-            if (!empty($_SESSION['uid']) && $_SESSION['uid'] === $post['uid']):
+            if (
+                !empty($_SESSION['uid']) &&
+                $_SESSION['uid'] === $post['uid']
+            ):
             ?>
 
                 <form action="/posts/delete/<?php echo $post['id']; ?>" method="post">

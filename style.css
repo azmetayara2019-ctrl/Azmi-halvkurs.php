@@ -3,7 +3,8 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    line-height: 1.6;
+    font-size: 17px;
+    line-height: 1.7;
 }
 
 /* VAD: Ge meny och innehåll luft. VARFÖR: Delarna ska inte ligga för tätt. */
@@ -45,13 +46,14 @@ form label, form input, form textarea {
 form input, form textarea {
     width: 100%;
     max-width: 450px;
-    padding: 7px;
+    padding: 10px;
+    font-size: 16px;
     box-sizing: border-box;
 }
 
 /* VAD: Förklara hur bildfältet används. */
 .hint {
-    font-size: 14px;
+    font-size: 15px;
 }
 
 /* VAD: Visa ett meddelande efter till exempel inloggning. */

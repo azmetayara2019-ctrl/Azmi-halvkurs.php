@@ -1,5 +1,3 @@
-/* VAD: Grundstil för hela sidan. VARFÖR: Texten ska vara tydlig och lättläst. */
-/* HUR: Samma enkla CSS med margin, padding och border som i undervisningen. */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
@@ -7,7 +5,6 @@ body {
     line-height: 1.7;
 }
 
-/* VAD: Ge meny och innehåll luft. VARFÖR: Delarna ska inte ligga för tätt. */
 header, main {
     max-width: 850px;
     margin: 20px auto;
@@ -15,21 +12,16 @@ header, main {
     border: 1px solid #aaa;
 }
 
-/* VAD: Ordna länkarna i menyn. VARFÖR: Besökaren ska hitta rätt. */
 nav a {
     margin-right: 16px;
 }
 
-/* VAD: Visa varje inlägg som ett kort. VARFÖR: Det ska påminna lite om Pinterest. */
 .post {
     border: 1px solid #bbb;
     padding: 16px;
     margin-bottom: 16px;
 }
 
-/* VAD: Anpassa bilden till inläggskortets bredd. */
-/* VARFÖR: Stora bilder ska inte gå utanför sidan. */
-/* HUR: Vi använder bara vanliga CSS-regler. */
 .post img {
     display: block;
     max-width: 100%;
@@ -37,8 +29,7 @@ nav a {
     margin-bottom: 12px;
 }
 
-/* VAD: Ge formulären luft. VARFÖR: De ska vara lätta att fylla i. */
-form label, form input, form textarea {
+form input, form textarea {
     display: block;
     margin-bottom: 10px;
 }
@@ -51,12 +42,10 @@ form input, form textarea {
     box-sizing: border-box;
 }
 
-/* VAD: Förklara hur bildfältet används. */
 .hint {
     font-size: 15px;
 }
 
-/* VAD: Visa ett meddelande efter till exempel inloggning. */
 .message {
     border: 1px solid #bbb;
     padding: 10px;

@@ -2,7 +2,6 @@
 
 <h2>Skapa ett inlägg</h2>
 
-<!-- action är adressen som får formuläret. enctype behövs för bilder. -->
 <form action="/posts" method="post" enctype="multipart/form-data">
     <input type="text" name="title" placeholder="Titel" required>
     <textarea name="text" placeholder="Skriv din text" required></textarea>

@@ -133,14 +133,16 @@ App::post('/posts', function () {
             return;
         }
 
-        // Godkänn bara JPG, PNG och WebP.
-        if ($info['mime'] == 'image/jpeg') {
-            $extension = 'jpg';
-        } elseif ($info['mime'] == 'image/png') {
-            $extension = 'png';
-        } elseif ($info['mime'] == 'image/webp') {
-            $extension = 'webp';
-        } else {
+        // Välj filändelse från bildens typ.
+        $extensions = [
+            'image/jpeg' => 'jpg',
+            'image/png' => 'png',
+            'image/webp' => 'webp'
+        ];
+
+        $extension = $extensions[$info['mime']] ?? '';
+
+        if ($extension == '') {
             Res::redirect_error('/posts/create', 'Välj JPG, PNG eller WebP');
             return;
         }

@@ -7,7 +7,7 @@ Projektet är inte kopplat till Edubytes.
 
 - Registrera dig med e-post och lösenord, logga in och logga ut.
 - Se alla inlägg utan att logga in.
-- Skapa inlägg med titel, text och valfri bild från datorn (JPG, PNG eller WebP, högst 2 MB).
+- Skapa inlägg med titel, text och valfri bild från datorn (JPG, PNG eller WebP, högst 10 MB).
 - Ta bort dina egna inlägg när du är inloggad.
 - Inläggen sparas i `posts.json`. Bilderna sparas i `uploads/`.
 
@@ -37,7 +37,7 @@ GitHub kör inte PHP-koden. Om samma projekt tidigare kördes på en annan serve
 - `views/` – enkla PHP-sidor med formulär och visning.
 - `style.css` – sidans grundläggande utseende.
 
-Koden innehåller korta svenska kommentarer som förklarar vad, varför och hur.
+Koden är förenklad och har korta svenska kommentarer. `session_start();` startar inloggningssessionen. Herds PHP-inställning skyddar sessionskakan med HttpOnly.
 
 ## Arbeta med projektet
 
